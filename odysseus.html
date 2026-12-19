@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Odysseus AI Workspace | Robert Harris</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0b1120;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+nav {
+    background: #111827;
+    padding: 20px 8%;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header {
+    background: linear-gradient(135deg, #0f172a, #172554);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+    color: #38bdf8;
+}
+
+h3 {
+    color: #7dd3fc;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 24px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #334155;
+}
+
+.tag {
+    display: inline-block;
+    background: #334155;
+    color: #bae6fd;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 4px;
+    font-size: 0.9rem;
+}
+
+pre {
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+code {
+    color: #93c5fd;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    background: #111827;
+    padding: 25px;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">← Back to Portfolio</a>
+</nav>
+
+<header>
+<h1>Odysseus AI Workspace</h1>
+<p>Docker Deployment | Containerization | Service Management</p>
+<p>Project Status: Deployed</p>
+</header>
+
+<main class="container">
+
+<section class="card">
+<h2>Project Overview</h2>
+
+<p>
+Deployed and managed an existing AI workspace application
+using Docker Desktop and Docker Compose.
+The objective was to gain practical experience with
+containerized applications, multi-service environments,
+and application infrastructure management.
+</p>
+
+<p>
+This project focuses on deployment and administration
+rather than development of the underlying application.
+</p>
+</section>
+
+<section class="card">
+<h2>Technology Stack</h2>
+
+<ul>
+<li>Docker Desktop</li>
+<li>Docker Compose</li>
+<li>Odysseus AI Workspace</li>
+<li>SearXNG</li>
+<li>ChromaDB</li>
+<li>ntfy</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Docker Compose Deployment</h2>
+
+<p>
+Used Docker Compose to manage the application's
+multi-container environment.
+</p>
+
+<p>
+Practiced stopping, removing, recreating, and
+starting containers through the command line.
+</p>
+
+<pre><code>docker compose down
+docker compose up -d</code></pre>
+
+<p>
+Verified successful container startup through
+Docker Compose output.
+</p>
+
+<img src="images/odysseus-compose.png"
+alt="Docker Compose terminal showing Odysseus containers starting successfully">
+</section>
+
+<section class="card">
+<h2>Container Management and Monitoring</h2>
+
+<p>
+Used Docker Desktop to monitor running containers,
+review container status, and observe CPU and
+memory utilization.
+</p>
+
+<p>
+The deployed environment includes separate containers
+for the main application, SearXNG, ChromaDB, and ntfy.
+</p>
+
+<img src="images/odysseus-docker.png"
+alt="Docker Desktop displaying the Odysseus container environment">
+</section>
+
+<section class="card">
+<h2>Odysseus Application Interface</h2>
+
+<p>
+Accessed the deployed Odysseus workspace through
+its user interface.
+</p>
+
+<p>
+The interface includes AI chat functionality and
+navigation options for search, notes, tasks,
+calendar, and other productivity tools.
+</p>
+
+<img src="images/odysseus-interface.png"
+alt="Odysseus AI Workspace user interface">
+</section>
+
+<section class="card">
+<h2>Skills Demonstrated</h2>
+
+<span class="tag">Docker</span>
+<span class="tag">Docker Compose</span>
+<span class="tag">Container Management</span>
+<span class="tag">Application Deployment</span>
+<span class="tag">Command-Line Administration</span>
+<span class="tag">Resource Monitoring</span>
+</section>
+
+<section class="card">
+<h2>Lessons Learned</h2>
+
+<ul>
+<li>
+Gained hands-on experience deploying an existing
+application using Docker Compose.
+</li>
+
+<li>
+Practiced managing multiple containerized services
+within a single application environment.
+</li>
+
+<li>
+Learned how to monitor container status and
+resource utilization using Docker Desktop.
+</li>
+
+<li>
+Developed familiarity with container lifecycle
+commands and service dependencies.
+</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Future Improvements</h2>
+
+<ul>
+<li>Explore Docker container networking.</li>
+<li>Practice reviewing container logs.</li>
+<li>Learn more about persistent volumes and data management.</li>
+<li>Document service configuration and troubleshooting.</li>
+</ul>
+</section>
+
+</main>
+
+<footer>
+<p>Robert Harris | IT Portfolio</p>
+<p>Odysseus AI Workspace Deployment</p>
+</footer>
+
+</body>
+</html>
