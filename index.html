@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robert Harris | IT Portfolio</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #e2e8f0;
+      line-height: 1.7;
+    }
+
+    nav {
+      background: #111827;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    nav strong { color: #38bdf8; }
+
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    nav a:hover { color: #38bdf8; }
+
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(135deg, #0f172a, #172554);
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 6vw, 3.5rem);
+      margin-bottom: 10px;
+    }
+
+    h2 { color: #38bdf8; }
+
+    .subtitle {
+      color: #93c5fd;
+      font-size: 1.2rem;
+    }
+
+    .container {
+      max-width: 1050px;
+      margin: auto;
+      padding: 55px 24px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #0284c7;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin: 10px;
+    }
+
+    .button:hover { background: #0369a1; }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #334155;
+    }
+
+    .card h3 { color: #7dd3fc; }
+
+    .tag {
+      display: inline-block;
+      background: #334155;
+      color: #bae6fd;
+      padding: 5px 10px;
+      border-radius: 5px;
+      margin: 4px 3px 4px 0;
+      font-size: 0.85rem;
+    }
+
+    footer {
+      text-align: center;
+      background: #111827;
+      padding: 25px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <strong>RH | IT Portfolio</strong>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Robert Harris</h1>
+  <p class="subtitle">
+    IT Support | Network Security | Systems Administration
+  </p>
+
+  <p>
+    Building practical IT skills through hands-on homelab projects,
+    networking, virtualization, and cybersecurity.
+  </p>
+
+  <a class="button" href="#projects">View My Projects</a>
+  <a class="button"
+     href="https://github.com/rharris-it"
+     target="_blank"
+     rel="noopener noreferrer">GitHub Profile</a>
+</header>
+
+<main>
+
+<section id="about" class="container">
+  <h2>About Me</h2>
+
+  <p>
+    I'm Robert Harris, an aspiring IT professional with an
+    Associate of Science in Network Security from Fresno City College.
+  </p>
+
+  <p>
+    I'm developing hands-on experience in Windows Server administration,
+    Linux, networking, and cybersecurity through my personal homelab.
+    My goal is to continue strengthening my technical skills while
+    pursuing opportunities in IT support, systems administration,
+    and cybersecurity.
+  </p>
+</section>
+
+<section id="projects" class="container">
+  <h2>Featured Projects</h2>
+
+  <div class="projects">
+
+    <article class="card">
+      <h3>Windows Server Infrastructure Homelab</h3>
+
+      <p>
+        Built a virtualized Windows Server environment featuring
+        Active Directory Domain Services, DNS, and DHCP.
+      </p>
+
+      <p>
+        Configured an Active Directory domain, created organizational
+        units and user accounts, and successfully joined a Windows
+        client to the domain.
+      </p>
+
+      <span class="tag">Windows Server</span>
+      <span class="tag">Active Directory</span>
+      <span class="tag">DNS</span>
+      <span class="tag">DHCP</span>
+      <span class="tag">VirtualBox</span>
+
+      <p><strong>Status:</strong> Ongoing</p>
+    </article>
+
+    <article class="card">
+      <h3>Linux Networking & Vulnerability Management</h3>
+
+      <p>
+        Created a virtual networking environment using Kali Linux
+        and Ubuntu.
+      </p>
+
+      <p>
+        Diagnosed and resolved network configuration issues,
+        established connectivity between virtual machines,
+        and verified Greenbone Vulnerability Management
+        installation in preparation for security assessments.
+      </p>
+
+      <span class="tag">Kali Linux</span>
+      <span class="tag">Ubuntu</span>
+      <span class="tag">GVM/OpenVAS</span>
+      <span class="tag">Networking</span>
+
+      <p><strong>Status:</strong> Ongoing</p>
+    </article>
+
+  </div>
+</section>
+
+<section id="skills" class="container">
+  <h2>Technical Skills</h2>
+
+  <span class="tag">Windows Server</span>
+  <span class="tag">Active Directory</span>
+  <span class="tag">Linux</span>
+  <span class="tag">TCP/IP</span>
+  <span class="tag">DNS</span>
+  <span class="tag">DHCP</span>
+  <span class="tag">VirtualBox</span>
+  <span class="tag">Wireshark</span>
+  <span class="tag">GVM/OpenVAS</span>
+  <span class="tag">Network Troubleshooting</span>
+</section>
+
+<section id="education" class="container">
+  <h2>Education & Training</h2>
+
+  <div class="card">
+    <h3>Fresno City College</h3>
+    <p>Associate of Science in Network Security</p>
+    <p>Completed</p>
+  </div>
+
+  <br>
+
+  <div class="card">
+    <h3>Calbright College</h3>
+    <p>CRM Platform Administration</p>
+    <p>In Progress</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Robert Harris | IT Portfolio</p>
+  <p>Fresno, California</p>
+</footer>
+
+</body>
+</html>
