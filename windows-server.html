@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Windows Server Homelab | Robert Harris</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0b1120;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+nav {
+    background: #111827;
+    padding: 20px 8%;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header {
+    background: linear-gradient(135deg, #0f172a, #172554);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+    color: #38bdf8;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 24px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #334155;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.tag {
+    display: inline-block;
+    background: #334155;
+    color: #bae6fd;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 4px;
+}
+
+footer {
+    text-align: center;
+    background: #111827;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">← Back to Portfolio</a>
+</nav>
+
+<header>
+<h1>Windows Server Infrastructure Homelab</h1>
+<p>Active Directory | DNS | DHCP | Network Administration</p>
+<p>Project Status: Ongoing</p>
+</header>
+
+<main class="container">
+
+<section class="card">
+<h2>Project Overview</h2>
+<p>
+Built a virtualized Windows Server environment using Oracle VirtualBox
+to gain practical experience with enterprise network infrastructure,
+system administration, and troubleshooting.
+</p>
+</section>
+
+<section class="card">
+<h2>Lab Environment</h2>
+<ul>
+<li>Oracle VirtualBox</li>
+<li>Windows Server (DC01)</li>
+<li>Windows Client (CLIENT01)</li>
+<li>Active Directory Domain: corp.local</li>
+<li>DHCP Scope: CorpLab</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Active Directory Configuration</h2>
+<p>
+Configured Active Directory Domain Services and established the
+corp.local domain. Created an organizational unit named CorpUsers
+and added a user account to practice centralized identity management.
+</p>
+
+<img src="images/active-directory.png"
+alt="Active Directory Users and Computers showing the corp.local domain">
+</section>
+
+<section class="card">
+<h2>Windows Client Domain Integration</h2>
+<p>
+Successfully joined CLIENT01 to the corp.local Active Directory domain,
+demonstrating Windows client integration with centralized domain services.
+</p>
+</section>
+
+<section class="card">
+<h2>DNS Configuration</h2>
+<p>
+Configured DNS forwarders to support name resolution for domains
+outside the local network.
+</p>
+
+<img src="images/dns.png"
+alt="Windows Server DNS forwarder configuration">
+</section>
+
+<section class="card">
+<h2>DHCP Configuration</h2>
+<p>
+Created and activated the CorpLab IPv4 DHCP scope to practice
+managing network address allocation.
+</p>
+
+<img src="images/dhcp.png"
+alt="Windows Server DHCP Manager showing the CorpLab scope">
+</section>
+
+<section class="card">
+<h2>Server Roles and Features</h2>
+<p>
+Installed Active Directory Domain Services, DNS, DHCP, and
+administrative tools using Windows Server Manager.
+</p>
+
+<img src="images/server-roles.png"
+alt="Windows Server roles and features installation">
+</section>
+
+<section class="card">
+<h2>Network Troubleshooting</h2>
+<p>
+Used Windows command-line utilities to test network connectivity
+between virtual machines and investigate communication issues.
+</p>
+</section>
+
+<section class="card">
+<h2>Skills Demonstrated</h2>
+
+<span class="tag">Windows Server</span>
+<span class="tag">Active Directory</span>
+<span class="tag">DNS</span>
+<span class="tag">DHCP</span>
+<span class="tag">VirtualBox</span>
+<span class="tag">Network Troubleshooting</span>
+</section>
+
+<section class="card">
+<h2>Next Steps</h2>
+<ul>
+<li>Continue practicing Group Policy configuration.</li>
+<li>Expand Active Directory user and group management.</li>
+<li>Perform additional network connectivity testing.</li>
+<li>Document troubleshooting procedures and results.</li>
+</ul>
+</section>
+
+</main>
+
+<footer>
+<p>Robert Harris | IT Portfolio</p>
+</footer>
+
+</body>
+</html>
