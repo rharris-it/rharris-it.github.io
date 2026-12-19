@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Linux Homelab | Robert Harris</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #0b1120;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+nav {
+    background: #111827;
+    padding: 20px 8%;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header {
+    background: linear-gradient(135deg, #0f172a, #172554);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+    color: #38bdf8;
+}
+
+h3 {
+    color: #7dd3fc;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 24px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #334155;
+}
+
+.tag {
+    display: inline-block;
+    background: #334155;
+    color: #bae6fd;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 4px;
+    font-size: 0.9rem;
+}
+
+.status {
+    color: #fbbf24;
+    font-weight: bold;
+}
+
+.success {
+    color: #4ade80;
+}
+
+code {
+    color: #93c5fd;
+}
+
+pre {
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    background: #111827;
+    padding: 25px;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">← Back to Portfolio</a>
+</nav>
+
+<header>
+<h1>Linux Networking & Vulnerability Management</h1>
+
+<p>Kali Linux | Ubuntu | GVM/OpenVAS | VirtualBox</p>
+
+<p class="status">Project Status: Ongoing</p>
+</header>
+
+<main class="container">
+
+<section class="card">
+<h2>Project Overview</h2>
+
+<p>
+Created a virtualized Linux homelab using Kali Linux and Ubuntu
+to develop practical experience with network configuration,
+Linux administration, troubleshooting, and vulnerability management.
+</p>
+
+<p>
+The initial objective was to establish communication between
+both virtual machines and prepare the environment for
+vulnerability assessments using Greenbone Vulnerability
+Management (GVM/OpenVAS).
+</p>
+</section>
+
+<section class="card">
+<h2>Lab Environment</h2>
+
+<ul>
+<li>Hypervisor: Oracle VirtualBox</li>
+<li>Machine 1: Kali Linux</li>
+<li>Machine 2: Ubuntu Linux</li>
+<li>Network Configuration: Host-Only Adapter</li>
+<li>Subnet: 192.168.56.0/24</li>
+<li>Vulnerability Scanner: GVM/OpenVAS</li>
+<li>Network Analysis Tool: Wireshark</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Network Configuration</h2>
+
+<p>
+Both virtual machines were configured to communicate
+through a VirtualBox Host-Only network.
+</p>
+
+<h3>IP Addressing</h3>
+
+<pre><code>Kali Linux:  192.168.56.103/24
+Ubuntu:      192.168.56.104/24
+
+Network:     192.168.56.0/24</code></pre>
+
+<p>
+This configuration allows both virtual machines to
+communicate within the same isolated virtual network.
+</p>
+</section>
+
+<section class="card">
+<h2>Network Troubleshooting</h2>
+
+<h3>Problem</h3>
+
+<p>
+During the initial configuration, Kali Linux was unable
+to communicate with Ubuntu.
+</p>
+
+<p>
+Attempts to ping the Ubuntu virtual machine resulted in
+the following error:
+</p>
+
+<pre><code>Network is unreachable</code></pre>
+
+<h3>Investigation</h3>
+
+<p>
+I used several Linux networking utilities to investigate
+the issue.
+</p>
+
+<pre><code>ip a
+ip route
+nmcli device status
+nmcli connection show</code></pre>
+
+<p>
+The investigation revealed that Kali Linux did not have
+a working IPv4 configuration on its network interface.
+</p>
+
+<h3>Resolution</h3>
+
+<p>
+After checking the VirtualBox Host-Only network settings
+and troubleshooting the network interface, I corrected
+Kali's network configuration.
+</p>
+
+<p>
+Both virtual machines were placed on the same subnet,
+allowing successful communication.
+</p>
+
+<h3>Verification</h3>
+
+<pre><code>ping 192.168.56.104</code></pre>
+
+<p class="success">
+Result: Successful ICMP communication between Kali Linux
+and Ubuntu.
+</p>
+</section>
+
+<section class="card">
+<h2>Greenbone Vulnerability Management</h2>
+
+<p>
+Installed and configured Greenbone Vulnerability
+Management (GVM/OpenVAS) on Kali Linux.
+</p>
+
+<p>
+Verified the installation using:
+</p>
+
+<pre><code>sudo gvm-check-setup</code></pre>
+
+<p>
+The setup verification confirmed that the scanner,
+management services, vulnerability feeds, and
+web interface were installed and operational.
+</p>
+
+<p>
+Successfully accessed the Greenbone web interface
+and configured administrator access.
+</p>
+
+<p class="status">
+Vulnerability scanning is still in progress.
+The scan configuration issue must be resolved
+before the first assessment can be completed.
+</p>
+</section>
+
+<section class="card">
+<h2>Wireshark</h2>
+
+<p>
+Wireshark is installed as part of the homelab
+environment and will be used for future network
+traffic analysis exercises.
+</p>
+
+<p>
+Planned exercises include examining ICMP traffic,
+DNS queries, and TCP connections.
+</p>
+</section>
+
+<section class="card">
+<h2>Skills Demonstrated</h2>
+
+<span class="tag">Linux Administration</span>
+<span class="tag">Network Troubleshooting</span>
+<span class="tag">TCP/IP</span>
+<span class="tag">VirtualBox</span>
+<span class="tag">Network Configuration</span>
+<span class="tag">GVM/OpenVAS</span>
+<span class="tag">Command-Line Tools</span>
+</section>
+
+<section class="card">
+<h2>Lessons Learned</h2>
+
+<ul>
+<li>
+Learned how incorrect IPv4 configuration can prevent
+communication between virtual machines.
+</li>
+
+<li>
+Gained experience investigating Linux network
+interfaces and routing information.
+</li>
+
+<li>
+Practiced troubleshooting VirtualBox Host-Only networking.
+</li>
+
+<li>
+Learned how to verify the installation and readiness
+of a vulnerability management platform.
+</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Next Steps</h2>
+
+<ul>
+<li>Resolve the missing GVM scan configuration.</li>
+<li>Perform a vulnerability assessment against Ubuntu.</li>
+<li>Document identified vulnerabilities.</li>
+<li>Apply appropriate remediation measures.</li>
+<li>Conduct a follow-up vulnerability scan.</li>
+<li>Analyze network traffic using Wireshark.</li>
+</ul>
+</section>
+
+</main>
+
+<footer>
+<p>Robert Harris | IT Portfolio</p>
+<p>Linux Networking & Vulnerability Management Homelab</p>
+</footer>
+
+</body>
+</html>
